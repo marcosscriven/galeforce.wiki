@@ -1,6 +1,6 @@
 Here's how to create a USB installer, for *either* installing GaleForce *or* returning the the stock firmware.
 
-1. Install the [OnHub Recovery Utility](https://chrome.google.com/webstore/detail/onhub-recovery-utility/eakkgknfmgeecamodkgdnoabcphgaidc?hl=en) in Chrome
+Install the [OnHub Recovery Utility](https://chrome.google.com/webstore/detail/onhub-recovery-utility/eakkgknfmgeecamodkgdnoabcphgaidc?hl=en) in Chrome, and follow the prompts as captured here:
 
 [[images/recovery-0.png|alt=recovery-0]]
 [[images/recovery-1.png|alt=recovery-1]]
