@@ -1,2 +1,2 @@
-[[images/recovery-0.png/|alt=recovery-0]]
+[[images/recovery-0.png|alt=recovery-0]]
 
